@@ -1,0 +1,16 @@
+{
+  "commands": [],
+  "logs": [
+    {
+      "id": "log-1787806864957-75e0e2",
+      "type": "startup",
+      "message": "Server started on port 8081",
+      "source": "system",
+      "createdAt": "2026-08-27T05:01:04.957Z",
+      "data": {
+        "port": "8081"
+      }
+    }
+  ],
+  "jobs": []
+}

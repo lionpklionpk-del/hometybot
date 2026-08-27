@@ -1,0 +1,20 @@
+{
+  "name": "line-drive-bot",
+  "version": "1.0.0",
+  "description": "LINE bot that saves group messages and images to Google Drive, organized by group and date",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "@line/bot-sdk": "^9.4.2",
+    "express": "^4.19.2",
+    "googleapis": "^140.0.1",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
